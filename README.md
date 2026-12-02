@@ -6,3 +6,10 @@ My research experience includes systematic reviews, meta-analyses, meta-regressi
 I am currently exploring my interest in neurosurgery, particularly neuro-oncology, with a growing interest in brain tumors and their treatment.
 
 This profile is a space to document my research journey, share projects, and continue learning as I develop my interests in neurosurgery and neuro-oncology.
+
+
+---
+
+## CV
+
+[View my CV](CV.md)

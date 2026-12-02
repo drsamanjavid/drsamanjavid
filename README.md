@@ -1,4 +1,4 @@
-# Saman Javid
+![Particle brain and spinal cord](particle_brain_spinal_cord.gif)# Saman Javid
 
 Medical graduate with research experience across few projects and several abstracts, primarily in internal medicine.
 

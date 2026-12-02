@@ -1,5 +1,4 @@
-![Particle brain and spinal cord](particle_brain_spinal_cord.gif)# Saman Javid
-
+# Saman Javid
 Medical graduate with research experience across few projects and several abstracts, primarily in internal medicine.
 
 My research experience includes systematic reviews, meta-analyses, meta-regression, statistical analysis using SPSS, risk-of-bias assessment, and scientific poster and graphic design.
